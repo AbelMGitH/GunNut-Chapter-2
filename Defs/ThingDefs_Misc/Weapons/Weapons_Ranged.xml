@@ -114,6 +114,7 @@
     <defName>HRK_ASVAL</defName>
     <label>AS VAL</label>
     <description>Subsonic Russian assault rifle mostly used by Russian Spetsnaz on sabotage/behind enemy line operations. This AS VAL features an OKP 7 sight, extended magazine and a comfortable foregrip.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_ASVAL</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -211,6 +212,7 @@
     <defName>HRK_GMSix</defName>
     <label>GM6 Lynx</label>
     <description>If the government only lets you own 5 round mag rifles may as well make each bullet count. The GM6 is a light bullpup anti-material .50 BMG semi-automatic rifle that allows the possibility of off hand firing.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_GMSix</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -305,6 +307,7 @@
     <defName>HRK_GThirtySix</defName>
     <label>G36C</label>
     <description>Widely used in Europe the G36 rifle is a polymer assault rifle made by the german company HK. This G36 features a Strikefire sight and a foregrip.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_GThirtySix</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -486,6 +489,7 @@
     <defName>HRK_SKS</defName>
     <label>Tapco SKS</label>
     <description>Soviet semi-automatic rifle, this SKS comes with the Tapco stock, a supressor, extended 35-round magazine, a foregrip and a frontal red dot sight.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_SKS</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -677,6 +681,7 @@
     <defName>HRK_MThreeEOne</defName>
     <label>M3E1</label>
     <description>Man-portable 84mm reusable anti-tank weapon. The M3E1 is the last iteration of the lightweight/low-cost weapon know as the Carl Gustaf recoilless rifle produced in Sweden.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_MThreeEOne</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -769,6 +774,7 @@
     <defName>HRK_Neopup</defName>
     <label>Neopup</label>
     <description>The South African semi-automatic light cannon made by Denel. This weird looking firearm shots a custom explosive projectile while behaving more like a rifle than a regular grenade launcher.</description>
+    <rotatable>true</rotatable>
     <graphicData>
       <texPath>Things/Weapons/HRK_Neopup</texPath>
       <graphicClass>Graphic_Single</graphicClass>
